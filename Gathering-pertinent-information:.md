@@ -1,5 +1,6 @@
 # Drill Bit Dispenser:
 ## Parts with specifications and the mechanism used:
-|-----|--------------------------|-----------------|
-|Sl.no|Parts with specifications |Mechanism        |
-|1
+|Sl.no|Name of dispenser|Parts with specifications |Mechanism        |
+|-----|-----------------|--------------------------|-----------------|
+|1.|Dog Food dispenser| Arduino Uno,Continuous Servo Motor,Rotary Encoder (Potentiometer with push click),RTC DS1307 (Real Time Clock),Bread board,10k Potentiometer,3D printed Archimedes' screw (3D CAD File uploaded),10k ohm Resistor,220 ohm Resistor,Push Button,LCD Display (compatible with arduino),47µF Capacitors,Jumper Cables|Transporting mechanism.|
+|2.|Water dispenser|12V Solenoid Valve,A length of hose (which should be able to withstand a fair bit of pressure),2x 3/4" hose clamps,Any 15x15x20 laser cut, homemade or cardboard box,Around 2x 1/2" female to male threaded pipe adapters, depending on whether your solenoid reaches the edge of your box,Some kind of drip tray with a grate to catch any liquid that spills,An Arduino Uno board,2x wire crimps which fit the solenoid valve you've bought,An HC-SR04 ultrasonic sensor,A breadboard,Some leads,Two 20cm long cables,2x bits of heat shrink tubing,Soldering equipment,A tap spout (or any spout which can connect to your solenoid),An N channel MOSFET,A 1K and A 10K resistor,A barrel jack (that can connect to your arduino board),Some extra wood for making a small table inside the box,Woodworking equipment,Spray or a water-based paint,Crimping equipment (some pliers and wire cutters)|
