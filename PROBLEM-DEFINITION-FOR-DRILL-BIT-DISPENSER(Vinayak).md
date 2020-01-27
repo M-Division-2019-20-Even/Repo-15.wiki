@@ -12,4 +12,4 @@
 8.|where the machine should be placed in the thinkering lab|office counter|objective|
 9.|How should the user be identified?|by scanning the identity card of the student(kletech student)|objective|
 10.|time limit for the user to use the drill bit|3 hours|constraint|
-11.|what features do you need in drill bit dispenser machine.|1.Dispense the drill bit one by one according the user input|functions|
+11.|what features do you need in drill bit dispenser machine.|1.Dispense the drill bit one by one according the user input 2).proper storage capacity should be present, so that drill bits can be stored 3).platform to hold dispensed drill bit 4).the drill machine should be portable 5).identification of the student that he is from the kletech college,by scanning the identity card 6).alert signal for the less number of drill bits of particular size  6).storing the drill bits according to the size 7).the machine will display the information of the student who has not returned the drill bits at the end of the day 9).   |functions|
