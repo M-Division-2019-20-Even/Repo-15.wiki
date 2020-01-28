@@ -70,6 +70,8 @@ Thinkering lab is in need of an automatic drill bit dispenser, which should be a
 |3.|Proper storage should be provided to store the drill bits of different sizes and the machine parts|
 |4.|Proper provision should be kept to collect the returned drill bits|
 
+**Design a automatic drill bit dispenser which is able to dispense the bits of desired size,it should be portable and user friendly.Machine must be able to scan the ID card and store details of the user.It should dispense 1 drill bit at a time.Budget should not exceed Rs 4000 to Rs 6000.Machine should display the details of the user at the end of the day who have not returned the bits.**
+
 
 
 
