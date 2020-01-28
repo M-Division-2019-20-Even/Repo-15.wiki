@@ -20,6 +20,7 @@ Thinkering lab is in need of an automatic drill bit dispenser, which should be a
 |7.|How many bits should be dispensed at a time?|1|Constraint|
 |8.|Where will the machine be placed?|Depends on the design of the machine.|Constraint|
 |9.|Total time we have, to complete the project?|3 months| Constraint|
+|10.| What is the time limit for the user to use the drill bit?|3 Hours|Constraint|
 
 
 
