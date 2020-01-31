@@ -16,3 +16,10 @@
 |8.|Should display the details of the user who has not returned the drill bits at the end of the day(closing hours)|
 |9.|Proper provisions to refill the machine|
 |10.|Provision to return the drill bits into the machine and notify that the product is returned| 
+# Function Tree
+# Function Clustering
+# Sub systems identified
+1.Identification information gathering unit.
+2.Storing unit.
+3.Dispensing unit.
+4.Notifying unit.
