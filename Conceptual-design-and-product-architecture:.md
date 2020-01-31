@@ -19,7 +19,7 @@
 # Function Tree
 # Function Clustering
 # Sub systems identified
-1.Identification information gathering unit.
-2.Storing unit.
-3.Dispensing unit.
-4.Notifying unit.
+1. Identification information gathering unit.
+1. Storing unit.
+1. Dispensing unit.
+1. Notifying unit.
