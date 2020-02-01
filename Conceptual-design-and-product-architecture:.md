@@ -29,4 +29,3 @@
 |Sl.no|Functions|Mean 1|Mean 2|Mean 3|Mean 3|
 |-----|---------|------|------|------|------|
 |1.|ID card scanning(collecting data)|Laser barcode scanner|CCD barcode scanner|Image barcode scanner|Pen type reader|
-|2.|
