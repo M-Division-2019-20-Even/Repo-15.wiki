@@ -19,7 +19,7 @@
 # Function Tree
 ![Screenshot (3)](https://user-images.githubusercontent.com/59868812/73515332-ed579580-441a-11ea-934e-2a86a2a99f39.png)
 # Function Clustering
-
+![Screenshot (5)](https://user-images.githubusercontent.com/59868812/73587617-450e0380-44e4-11ea-958a-bfae0e67861c.png)
 # Sub systems identified
 1. Identification information gathering unit.
 1. Storing unit.
