@@ -17,8 +17,9 @@
 |9.|Proper provisions to refill the machine|
 |10.|Provision to return the drill bits into the machine and notify that the product is returned| 
 # Function Tree
-![Screenshot (3)](https://user-images.githubusercontent.com/59868812/73515332-ed579580-441a-11ea-934e-2a86a2a99f39.png))
+![Screenshot (3)](https://user-images.githubusercontent.com/59868812/73515332-ed579580-441a-11ea-934e-2a86a2a99f39.png)
 # Function Clustering
+
 # Sub systems identified
 1. Identification information gathering unit.
 1. Storing unit.
