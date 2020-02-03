@@ -25,4 +25,5 @@
 1. Storing unit.
 1. Dispensing unit.
 1. Notifying unit.
+![Screenshot (12)](https://user-images.githubusercontent.com/59868812/73649925-e2b13080-46a6-11ea-85ba-4495f73a8dda.png)
 
