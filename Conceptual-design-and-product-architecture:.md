@@ -46,13 +46,14 @@
 # Pugh chart
 |Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
 |----------|---------|---------|---------|---------|
-|1.|||||
-|2.|||||
-|3.|||||
-|4.||||||
-|+Score|||||
-|-Score|||||
-|Total|||||
+|Authentication||Datum|||
+|Storing and dispensing||Datum|||
+|Cost||Datum|||
+|Notification||Datum|||
+|Portability||Datum|||
+|+Score||0|||
+|-Score||0|||
+|Total||0|||
 ## Justification
 |Concepts|Objectives|Score Given|Justification|
 |--------|----------|-----------|-------------|  
