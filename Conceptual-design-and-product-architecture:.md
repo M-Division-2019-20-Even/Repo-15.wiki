@@ -34,6 +34,7 @@
 ## Concept 3
 ![](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/IMG_20200203_172838__01.jpg)
 ## Concept 4
+
 # Concept selection
 ## Weitage to objectives
 |Sl.no|Objectives|Weightages|
@@ -46,14 +47,14 @@
 # Pugh chart
 |Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
 |----------|---------|---------|---------|---------|
-|Authentication||Datum|||
-|Storing and dispensing||Datum|||
-|Cost||Datum|||
-|Notification||Datum|||
-|Portability||Datum|||
-|+Score||0|||
-|-Score||0|||
-|Total||0|||
+|Authentication|0|Datum|0|0|
+|Storing and dispensing|+|Datum|+|++|
+|Cost|-|Datum|+|+|
+|Notification|0|Datum|0|0|
+|Portability|+|Datum|+|++|
+|+Score|13|0|19|32|
+|-Score|6|0|0|0|
+|Total|7|0|19|32|
 ## Justification
 |Concepts|Objectives|Score Given|Justification|
 |--------|----------|-----------|-------------|  
