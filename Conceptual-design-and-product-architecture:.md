@@ -25,7 +25,4 @@
 1. Storing unit.
 1. Dispensing unit.
 1. Notifying unit.
-# Morphological chart
-|Sl.no|Functions|Mean 1|Mean 2|Mean 3|Mean 3|
-|-----|---------|------|------|------|------|
-|1.|ID card scanning(collecting data)|Laser barcode scanner|CCD barcode scanner|Image barcode scanner|Pen type reader|
+
