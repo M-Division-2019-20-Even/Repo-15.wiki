@@ -31,7 +31,7 @@
 ![](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/IMG_20200203_170856.jpg)
 
 ## Concept 2
-
+![](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/IMG_20200203_170925.jpg)
 
 ## Concept 3
 ## Concept 4
@@ -39,10 +39,11 @@
 ## Weitage to objectives
 |Sl.no|Objectives|Weightages|
 |-----|----------|----------|
-|1.|||
-|2.|||
-|3.|||
-|4.|||
+|1.|Authentication|7|
+|2.|Storing and dispensing|9|
+|3.|Cost|6|
+|4.|Notification|7|
+|5.|Portability|4|
 # Pugh chart
 |Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
 |----------|---------|---------|---------|---------|
