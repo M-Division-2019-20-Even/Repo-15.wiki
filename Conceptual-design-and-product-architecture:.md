@@ -29,11 +29,10 @@
 # Concept generation
 ## Concept 1
 ![](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/IMG_20200203_170856.jpg)
-
 ## Concept 2
 ![](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/IMG_20200203_170925.jpg)
-
 ## Concept 3
+
 ## Concept 4
 # Concept selection
 ## Weitage to objectives
