@@ -25,7 +25,7 @@
 1. Storing unit.
 1. Dispensing unit.
 1. Notifying unit.
-![Screenshot (13)](https://user-images.githubusercontent.com/59868812/73658143-d5517180-46b9-11ea-87e6-438bef759296.png)
+![](https://user-images.githubusercontent.com/59868812/73658143-d5517180-46b9-11ea-87e6-438bef759296.png)
 # Concept generation
 ## Concept 1
 ![](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/IMG_20200203_170856.jpg)
