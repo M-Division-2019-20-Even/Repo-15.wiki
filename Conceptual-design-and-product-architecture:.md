@@ -26,4 +26,31 @@
 1. Dispensing unit.
 1. Notifying unit.
 ![Screenshot (12)](https://user-images.githubusercontent.com/59868812/73649925-e2b13080-46a6-11ea-85ba-4495f73a8dda.png)
+# Concept generation
+## Concept 1
+## Concept 2
+## Concept 3
+## Concept 4
+# Concept selection
+## Weitage to objectives
+|Sl.no|Objectives|Weightages|
+|-----|----------|----------|
+|1.|||
+|2.|||
+|3.|||
+|4.|||
+# Pugh chart
+|Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
+|----------|---------|---------|---------|---------|
+|1.|||||
+|2.|||||
+|3.|||||
+|4.||||||
+|+Score|||||
+|-Score|||||
+|Total|||||
+## Justification
+|Concepts|Objectives|Score Given|Justification|
+|--------|----------|-----------|-------------|  
+
 
