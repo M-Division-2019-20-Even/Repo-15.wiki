@@ -1,5 +1,5 @@
 # Concept selection
-## Weitage to objectives
+## Weightage to objectives
 |Sl.no|Objectives|Weightages|
 |-----|----------|----------|
 |1.|Authentication|7|
