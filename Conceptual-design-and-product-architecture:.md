@@ -19,7 +19,7 @@
 # Function Tree
 ![](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/Screenshot%20(15).png)
 # Function Clustering
-
+![](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/Screenshot%20(14).png)
 # Sub systems identified
 1. Identification information gathering unit.
 1. Storing unit.
