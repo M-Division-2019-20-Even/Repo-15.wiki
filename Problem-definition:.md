@@ -69,16 +69,6 @@ Thinkering lab is in need of an automatic drill bit dispenser, which should be a
 
 
 
-|Sl. No.|Functions|
-|-------|---------|
-|1.|Display the names of the students who have not returned the drill bits at the end of the day|
-|2.|Alert signal should be given when there are less than 5 drill bits|
-|3.|Proper storage should be provided to store the drill bits of different sizes and the machine parts|
-|4.|Platform to hold dispensed drill bit|
-|5.|dispense the drill bit one by one according the user input|
-|6.|The drill bit machine should be portable|
-|7.|Identification of the student that he is from the kletech college,by scanning the identity card.
-|8.|refilling the machine with drill bits when alert signal is given by the machine.
 
 
 **Design a automatic drill bit dispenser which is able to dispense the bits of desired size,it should be portable and user friendly.Machine must be able to scan the ID card and store details of the user.It should dispense 1 drill bit at a time.Budget should not exceed Rs 4000 to Rs 6000.Machine should display the details of the user at the end of the day who have not returned the bits it consists of following features: display the names of the students who have not returned the drill bits at the end of the day ,alert signal should be given when there are less than 5 drill bits,proper storage should be provided to store the drill bits of different sizes and the machine parts,platform to hold dispensed drill bit,dispense the drill bit one by one according the user input,the drill bit machine should be portable,identification of the student that he is from the kletech college,by scanning the identity card,refilling the machine with drill bits when alert signal is given by the machine.**
