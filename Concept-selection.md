@@ -46,4 +46,4 @@
 ||Notification|0|When compared to datum it is having same weightage.|
 ||Portability|++|It is very easy to carry.|
 ## Selected design
-
+![](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/IMG20200206220338.jpg)
