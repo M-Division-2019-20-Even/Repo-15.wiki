@@ -41,7 +41,7 @@
 ||Portability|+|It is easy to carry.|
 |Concept 4||||
 ||Authentication|0|When compared to datum it is having same weightage.|
-||Storing and dispensing|++|It is simple to store and dispense than all the other alternatives.|
+||Storing and dispensing|+|It is simple to store and dispense than all the other alternatives.|
 ||Cost|++|It requires less materials.|
 ||Notification|0|When compared to datum it is having same weightage.|
 ||Portability|++|It is very easy to carry.|
