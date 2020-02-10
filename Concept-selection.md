@@ -12,7 +12,7 @@
 |----------|---------|---------|---------|---------|
 |Authentication|0|Datum|0|0|
 |Storing and dispensing|+|Datum|+|++|
-|Cost|+|Datum|-|+|
+|Cost|+|Datum|-|++|
 |Notification|0|Datum|0|0|
 |Portability|+|Datum|+|++|
 |+Score|19|0|13|32|
@@ -42,7 +42,7 @@
 |Concept 4||||
 ||Authentication|0|When compared to datum it is having same weightage.|
 ||Storing and dispensing|++|It is simple to store and dispense than all the other alternatives.|
-||Cost|+|It requires standard materials like piston.|
+||Cost|++|It requires less materials.|
 ||Notification|0|When compared to datum it is having same weightage.|
 ||Portability|++|It is very easy to carry.|
 ## Selected design
