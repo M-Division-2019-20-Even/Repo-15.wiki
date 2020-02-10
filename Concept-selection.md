@@ -11,13 +11,13 @@
 |Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
 |----------|---------|---------|---------|---------|
 |Authentication|0|Datum|0|0|
-|Storing and dispensing|+|Datum|+|++|
+|Storing and dispensing|+|Datum|+|+|
 |Cost|+|Datum|-|++|
 |Notification|0|Datum|0|0|
 |Portability|+|Datum|+|++|
-|+Score|19|0|13|32|
+|+Score|19|0|13|29|
 |-Score|0|0|6|0|
-|Total|19|0|7|32|
+|Total|19|0|7|29|
 ## Justification
 |Concepts|Objectives|Score Given|Justification|
 |--------|----------|-----------|-------------|  
