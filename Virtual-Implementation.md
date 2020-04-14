@@ -25,3 +25,4 @@
 ![](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/WhatsApp%20Image%202020-04-14%20at%209.10.21%20PM.jpeg)
 ## Entire system:
 ![](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/Screenshot%20(33).png)
+# d.Bill Of Materials:
