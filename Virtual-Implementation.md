@@ -4,4 +4,4 @@
 ## 2.LCD Screen:
 ![LCD screen](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/Screenshot%20(26).png)
 ## 3.Dispensing part:
-
+![Dispensing part](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/Screenshot%20(27).png)
