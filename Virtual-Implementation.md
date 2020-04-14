@@ -16,7 +16,7 @@
 ![RFID scanner](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/RFID%20scanner.png)
 ## 2.LCD Screen:
 ![LCD screen](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/LCD%20screen.png)
-## 3.Stepper motor:
-![Stepper motor](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/Stepper%20motor.png)
+## 3.DC motor:
+
 # Full System:
 ![Full circuit](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/full%20circuit.png) 
