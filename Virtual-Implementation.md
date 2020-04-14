@@ -11,3 +11,12 @@
 ![Platform](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/Screenshot%20(29).png)
 # Assembly of entire system:
 ![3D model](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/Screenshot%20(30).png)
+# b.Circuit diagram:
+## 1.RFID scanner:
+
+## 2.LCD Screen:
+
+## 3.Stepper motor:
+
+# Full System:
+ 
