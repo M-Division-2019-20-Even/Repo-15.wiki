@@ -19,4 +19,4 @@
 ## 3.Stepper motor:
 ![Stepper motor](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/Stepper%20motor.png)
 # Full System:
- 
+![Full circuit](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/full%20circuit.png) 
