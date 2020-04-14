@@ -17,6 +17,6 @@
 ## 2.LCD Screen:
 ![LCD screen](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/LCD%20screen.png)
 ## 3.Stepper motor:
-
+![Stepper motor](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/Stepper%20motor.png)
 # Full System:
  
