@@ -8,5 +8,6 @@
 ## 4.Casing:
 ![Casing](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/Screenshot%20(28).png)
 ## 5.Platform:
+![Platform](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/Screenshot%20(29).png)
+# Assembly of entire system:
 
-# 
