@@ -18,8 +18,9 @@
 ![LCD screen](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/LCD%20screen.png)
 ## 3.DC motor:
 ![DC motor](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/Screenshot%20(31).png)
-# Full System:
+# Entire System:
 ![Full circuit](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/full%20circuit.png) 
 # c.Flow chart:
 ## RFID scanner:
 ![](https://github.com/M-Division-2019-20-Even/Repo-15/blob/master/WhatsApp%20Image%202020-04-14%20at%209.10.21%20PM.jpeg)
+## Entire system:
